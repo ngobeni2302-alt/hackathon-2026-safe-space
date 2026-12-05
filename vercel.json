@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/SafeSpace_Empower/SafeSpace_Empower_V13.html"
+    }
+  ]
+}
